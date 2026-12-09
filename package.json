@@ -1,0 +1,18 @@
+{
+  "name": "falseok-mcp",
+  "version": "0.1.0",
+  "mcpName": "website.benchmarked/falseok",
+  "description": "MCP server for falseok: tells an AI agent when a scraped page or API answer is a block, captcha, login wall or empty shell dressed as 200 OK.",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "scraping", "web-scraping", "captcha", "block-detection", "soft-404", "data-quality", "ai-agents"],
+  "license": "MIT",
+  "author": "Benchmarked",
+  "homepage": "https://github.com/benchmarked-hq/falseok-mcp#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/benchmarked-hq/falseok-mcp.git" },
+  "bugs": { "url": "https://github.com/benchmarked-hq/falseok-mcp/issues" },
+  "main": "index.js",
+  "bin": { "falseok-mcp": "index.js" },
+  "files": ["index.js"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "falseok": "^0.7.0" }
+}
