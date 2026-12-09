@@ -5,12 +5,12 @@
   "description": "Tells an agent when a fetched page or API answer is a block, captcha or empty shell, not content.",
   "websiteUrl": "https://benchmarked.website/falseok/",
   "repository": { "url": "https://github.com/benchmarked-hq/falseok-mcp", "source": "github" },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "falseok-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": { "type": "stdio" }
     }
   ]
